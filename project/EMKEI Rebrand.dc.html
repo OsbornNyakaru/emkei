@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="design_doc_mode" content="canvas">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#e9e7e2;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .dv-turn{padding:48px 52px 40px;border-bottom:1px solid rgba(0,0,0,.08)}
+  .dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 26px}
+  .dv-tid{font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#12335a;color:#fff;border-radius:4px;text-decoration:none}
+  .dv-tname{font:600 13px/1.2 Inter,sans-serif;color:#12335a}
+  .dv-opts{display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start}
+  .dv-opt{flex:none;display:flex;flex-direction:column;gap:11px}
+  .dv-oid{font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#12335a;border-radius:5px;text-decoration:none}
+  .dv-olabel{display:flex;align-items:baseline;gap:9px;font:400 12px/1.35 Inter,sans-serif;color:rgba(0,0,0,.55);max-width:520px}
+  .dv-card{max-width:100%;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:10px;box-shadow:0 12px 40px -12px rgba(0,0,0,.22);overflow:hidden}
+  .dv-opt:target .dv-oid{background:#c98a2b;color:#fff}
+  .dv-next{margin:26px 0 0;font:12px/1.6 Inter,sans-serif;color:rgba(0,0,0,.5);max-width:900px}
+  .ph{position:relative;background-color:#dfe6e3;background-image:repeating-linear-gradient(135deg,rgba(18,51,90,.05) 0 10px,transparent 10px 20px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .ph span{font:500 10px ui-monospace,Menlo,monospace;letter-spacing:.04em;color:rgba(18,51,90,.5);text-transform:uppercase;background:rgba(255,255,255,.6);padding:4px 8px;border-radius:3px}
+  .ph.dark{background-color:#14304d;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 10px,transparent 10px 20px)}
+  .ph.dark span{color:rgba(255,255,255,.6);background:rgba(0,0,0,.25)}
+</style>
+</helmet>
+
+<section class="dv-turn" id="t1">
+  <div class="dv-thd"><a class="dv-tid" href="#t1">1</a><span class="dv-tname">EMKEI rebrand — rationale + 3 homepage directions</span></div>
+
+  <div class="dv-opts">
+
+    <!-- RATIONALE CARD -->
+    <div class="dv-opt">
+      <div class="dv-olabel"><a class="dv-oid" href="#t1">brief</a>My read of the brand + working palette</div>
+      <div class="dv-card" style="width:360px;padding:0">
+        <div style="padding:26px 26px 20px;background:#12335a;color:#fff">
+          <div style="font:600 10px ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#c9a86b">EMKEI Innovations</div>
+          <div style="font:600 20px/1.25 'Space Grotesk',sans-serif;margin-top:10px">Life Sciences Process Solutions for Africa</div>
+        </div>
+        <div style="padding:22px 26px 26px;font:400 13px/1.6 Inter,sans-serif;color:#2f3a48">
+          <p style="margin:0 0 14px">Positioning: a credible, world-class biomanufacturing partner — capacity building, consultancy &amp; regulatory strengthening, <em>led by Africans, for Africa</em>.</p>
+          <p style="margin:0 0 8px;font-weight:600;color:#12335a">Working palette (confirm your exact hexes)</p>
+          <div style="display:flex;gap:8px;margin-bottom:16px">
+            <div style="flex:1"><div style="height:34px;border-radius:5px;background:#12335a"></div><div style="font:500 9px ui-monospace,monospace;margin-top:4px;color:#6a7480">#14312B ink</div></div>
+            <div style="flex:1"><div style="height:34px;border-radius:5px;background:#2f6ba8"></div><div style="font:500 9px ui-monospace,monospace;margin-top:4px;color:#6a7480">#2F7D6B teal</div></div>
+            <div style="flex:1"><div style="height:34px;border-radius:5px;background:#c98a2b"></div><div style="font:500 9px ui-monospace,monospace;margin-top:4px;color:#6a7480">#C98A2B gold</div></div>
+            <div style="flex:1"><div style="height:34px;border-radius:5px;background:#f4f2ec;border:1px solid #e2e0d8"></div><div style="font:500 9px ui-monospace,monospace;margin-top:4px;color:#6a7480">#F4F2EC paper</div></div>
+          </div>
+          <p style="margin:0;font:400 12px/1.55 Inter;color:#6a7480">Type: <strong style="color:#12335a">Space Grotesk</strong> for display + <strong style="color:#12335a">Inter</strong> for text. Same across all three directions so you're comparing layout &amp; mood, not fonts.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1a CLEAN & CLINICAL -->
+    <div class="dv-opt" id="1a">
+      <div class="dv-olabel"><a class="dv-oid" href="#1a">1a</a>Clean &amp; clinical — whitespace, thin rules, precise grid. Quiet confidence.</div>
+      <div class="dv-card" style="width:1080px">
+        <!-- nav -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:20px 40px;border-bottom:1px solid #ececec">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div style="width:26px;height:26px;border-radius:6px;background:#12335a;display:flex;align-items:center;justify-content:center;color:#c98a2b;font:700 13px 'Space Grotesk'">E</div>
+            <span style="font:600 16px 'Space Grotesk';color:#12335a;letter-spacing:-.01em">EMKEI</span>
+          </div>
+          <div style="display:flex;gap:30px;font:500 13.5px Inter;color:#38414d">
+            <span>Services</span><span>About</span><span>Blog</span><span>Contact</span>
+          </div>
+          <div style="font:600 13px Inter;color:#12335a;border:1px solid #12335a;padding:9px 18px;border-radius:6px">Contact us</div>
+        </div>
+        <!-- hero -->
+        <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:70px 40px 60px;align-items:center">
+          <div>
+            <div style="font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2f6ba8;margin-bottom:22px">Life Sciences Process Solutions</div>
+            <div style="font:600 52px/1.06 'Space Grotesk';color:#12335a;letter-spacing:-.02em">Driving Africa's biomanufacturing breakthroughs.</div>
+            <p style="font:400 17px/1.6 Inter;color:#525d68;margin:24px 0 32px;max-width:440px">Strategic planning grounded in local realities — from feasibility to GMP-ready manufacturing and regulatory excellence.</p>
+            <div style="display:flex;gap:14px">
+              <div style="background:#12335a;color:#fff;font:600 14px Inter;padding:14px 26px;border-radius:7px">Explore our services</div>
+              <div style="color:#12335a;font:600 14px Inter;padding:14px 22px;border-radius:7px;border:1px solid #d6d6d0">Company profile</div>
+            </div>
+          </div>
+          <div class="ph" style="height:360px;border-radius:12px"><span>Bioprocessing facility · 4:5</span></div>
+        </div>
+        <!-- stat strip -->
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ececec">
+          <div style="padding:26px 34px;border-right:1px solid #ececec"><div style="font:600 30px 'Space Grotesk';color:#12335a">6+</div><div style="font:400 12.5px Inter;color:#6a7480;margin-top:4px">African countries served</div></div>
+          <div style="padding:26px 34px;border-right:1px solid #ececec"><div style="font:600 30px 'Space Grotesk';color:#12335a">WHO</div><div style="font:400 12.5px Inter;color:#6a7480;margin-top:4px">ML3 pathway support</div></div>
+          <div style="padding:26px 34px;border-right:1px solid #ececec"><div style="font:600 30px 'Space Grotesk';color:#12335a">USAID</div><div style="font:400 12.5px Inter;color:#6a7480;margin-top:4px">GIZ · Africa CDC partners</div></div>
+          <div style="padding:26px 34px"><div style="font:600 30px 'Space Grotesk';color:#12335a">100%</div><div style="font:400 12.5px Inter;color:#6a7480;margin-top:4px">Locally-grounded solutions</div></div>
+        </div>
+        <!-- services -->
+        <div style="padding:56px 40px 64px;background:#faf9f5">
+          <div style="font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2f6ba8;margin-bottom:8px">What we do, what you gain</div>
+          <div style="font:600 28px 'Space Grotesk';color:#12335a;margin-bottom:30px;letter-spacing:-.01em">Strategic biomanufacturing consultancy</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+            <div style="background:#fff;border:1px solid #ececec;border-radius:10px;padding:26px">
+              <div style="width:36px;height:36px;border-radius:8px;background:#e7eff8;display:flex;align-items:center;justify-content:center;color:#2f6ba8;font:600 15px 'Space Grotesk';margin-bottom:16px">01</div>
+              <div style="font:600 16px 'Space Grotesk';color:#12335a;margin-bottom:8px">Strategic consultancy</div>
+              <p style="font:400 13.5px/1.55 Inter;color:#6a7480;margin:0">Actionable roadmaps and regulatory clarity tailored to African markets.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #ececec;border-radius:10px;padding:26px">
+              <div style="width:36px;height:36px;border-radius:8px;background:#e7eff8;display:flex;align-items:center;justify-content:center;color:#2f6ba8;font:600 15px 'Space Grotesk';margin-bottom:16px">02</div>
+              <div style="font:600 16px 'Space Grotesk';color:#12335a;margin-bottom:8px">Capacity building &amp; training</div>
+              <p style="font:400 13.5px/1.55 Inter;color:#6a7480;margin:0">Skilled local workforce, operational readiness, and sustainable know-how.</p>
+            </div>
+            <div style="background:#fff;border:1px solid #ececec;border-radius:10px;padding:26px">
+              <div style="width:36px;height:36px;border-radius:8px;background:#e7eff8;display:flex;align-items:center;justify-content:center;color:#2f6ba8;font:600 15px 'Space Grotesk';margin-bottom:16px">03</div>
+              <div style="font:600 16px 'Space Grotesk';color:#12335a;margin-bottom:8px">Ecosystem strengthening</div>
+              <p style="font:400 13.5px/1.55 Inter;color:#6a7480;margin:0">Stronger institutions, policy alignment, and long-term manufacturing capacity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1b BOLD & EDITORIAL -->
+    <div class="dv-opt" id="1b">
+      <div class="dv-olabel"><a class="dv-oid" href="#1b">1b</a>Bold &amp; editorial — oversized display type, deep green color blocks, gold accent. Institutional gravitas.</div>
+      <div class="dv-card" style="width:1080px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 44px;background:#12335a">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div style="width:26px;height:26px;border-radius:6px;background:#c98a2b;display:flex;align-items:center;justify-content:center;color:#12335a;font:700 13px 'Space Grotesk'">E</div>
+            <span style="font:600 16px 'Space Grotesk';color:#fff;letter-spacing:-.01em">EMKEI</span>
+          </div>
+          <div style="display:flex;gap:30px;font:500 13.5px Inter;color:rgba(255,255,255,.82)"><span>Services</span><span>About</span><span>Blog</span><span>Contact</span></div>
+          <div style="font:600 13px Inter;color:#12335a;background:#c98a2b;padding:9px 18px;border-radius:6px">Contact us</div>
+        </div>
+        <!-- big hero -->
+        <div style="background:#12335a;padding:56px 44px 64px;position:relative;overflow:hidden">
+          <div style="position:absolute;right:-80px;top:-80px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(201,138,43,.22),transparent 70%)"></div>
+          <div style="font:600 12px ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#c9a86b;margin-bottom:26px">Advancing Africa's biomanufacturing future</div>
+          <div style="font:700 72px/.98 'Space Grotesk';color:#fff;letter-spacing:-.03em;max-width:860px">Biomanufacturing, <span style="color:#c98a2b">built in Africa.</span></div>
+          <p style="font:400 18px/1.6 Inter;color:rgba(255,255,255,.72);margin:28px 0 34px;max-width:520px">We empower the continent's life-sciences ecosystem through local manufacturing, scalable technologies, and workforce empowerment.</p>
+          <div style="display:flex;gap:14px;align-items:center">
+            <div style="background:#c98a2b;color:#12335a;font:600 14px Inter;padding:15px 28px;border-radius:7px">Partner with us</div>
+            <div style="color:#fff;font:600 14px Inter;padding:15px 24px;border-radius:7px;border:1px solid rgba(255,255,255,.28)">Our services →</div>
+          </div>
+        </div>
+        <div class="ph dark" style="height:300px"><span>Full-bleed lab / scientists — 21:9</span></div>
+        <!-- pillars -->
+        <div style="padding:60px 44px 66px">
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:end;margin-bottom:36px">
+            <div style="font:700 40px/1.05 'Space Grotesk';color:#12335a;letter-spacing:-.02em">Shaping Africa's<br>biomanufacturing future</div>
+            <p style="font:400 15px/1.65 Inter;color:#6a7480;margin:0 0 4px;max-width:380px">Our purpose is grounded in driving sustainable health outcomes — mission, vision and values in every engagement.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid #12335a">
+            <div style="padding:28px 26px 8px;border-right:1px solid #e6e6e0">
+              <div style="font:600 11px ui-monospace,monospace;color:#c98a2b;margin-bottom:14px">01 / MISSION</div>
+              <p style="font:400 15px/1.6 Inter;color:#2f3a48;margin:0">Empower Africa's ecosystem through integrated solutions that strengthen local manufacturing and regulatory readiness.</p>
+            </div>
+            <div style="padding:28px 26px 8px;border-right:1px solid #e6e6e0">
+              <div style="font:600 11px ui-monospace,monospace;color:#c98a2b;margin-bottom:14px">02 / VISION</div>
+              <p style="font:400 15px/1.6 Inter;color:#2f3a48;margin:0">The continent's most trusted partner in building resilient, self-reliant biomanufacturing infrastructure.</p>
+            </div>
+            <div style="padding:28px 26px 8px">
+              <div style="font:600 11px ui-monospace,monospace;color:#c98a2b;margin-bottom:14px">03 / VALUES</div>
+              <p style="font:400 15px/1.6 Inter;color:#2f3a48;margin:0">Scientific integrity, local empowerment, collaboration, and African-led innovation, globally benchmarked.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 1c DATA-DRIVEN / WARM HUMAN -->
+    <div class="dv-opt" id="1c">
+      <div class="dv-olabel"><a class="dv-oid" href="#1c">1c</a>Techy + human — dark data-band hero with a molecular motif, imagery-led proof. Modern &amp; forward-looking.</div>
+      <div class="dv-card" style="width:1080px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:18px 40px;background:#fff;border-bottom:1px solid #ececec">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div style="width:26px;height:26px;border-radius:50%;background:#2f6ba8;display:flex;align-items:center;justify-content:center;color:#fff;font:700 12px 'Space Grotesk'">E</div>
+            <span style="font:600 16px 'Space Grotesk';color:#12335a">EMKEI</span>
+          </div>
+          <div style="display:flex;gap:28px;font:500 13.5px Inter;color:#38414d"><span>Services</span><span>About</span><span>Blog</span><span>Contact</span><span style="color:#2f6ba8;font-weight:600">Resources</span></div>
+          <div style="font:600 13px Inter;color:#fff;background:#2f6ba8;padding:9px 18px;border-radius:20px">Book a call</div>
+        </div>
+        <!-- hero with dotted grid -->
+        <div style="background:#0c2038;padding:60px 40px;position:relative;overflow:hidden">
+          <div style="position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.3px,transparent 1.3px);background-size:26px 26px;opacity:.6"></div>
+          <div style="position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center">
+            <div>
+              <div style="display:inline-flex;align-items:center;gap:8px;font:500 12px Inter;color:#93c1e6;background:rgba(47,107,168,.2);border:1px solid rgba(147,193,230,.25);padding:6px 12px;border-radius:20px;margin-bottom:22px"><span style="width:6px;height:6px;border-radius:50%;background:#93c1e6;display:inline-block"></span>Kenya-based · pan-African reach</div>
+              <div style="font:600 46px/1.08 'Space Grotesk';color:#fff;letter-spacing:-.02em">From feasibility to <span style="color:#93c1e6">self-sufficiency.</span></div>
+              <p style="font:400 16px/1.6 Inter;color:rgba(255,255,255,.66);margin:22px 0 30px;max-width:440px">Fit-for-purpose biomanufacturing technology and process solutions, engineered for African infrastructure realities.</p>
+              <div style="display:flex;gap:12px">
+                <div style="background:#c98a2b;color:#12335a;font:600 14px Inter;padding:13px 24px;border-radius:8px">Start a project</div>
+                <div style="color:#fff;font:600 14px Inter;padding:13px 20px;border-radius:8px;border:1px solid rgba(255,255,255,.24)">See case studies</div>
+              </div>
+            </div>
+            <div class="ph dark" style="height:320px;border-radius:14px;border:1px solid rgba(255,255,255,.12)"><span>African scientists at work</span></div>
+          </div>
+        </div>
+        <!-- proof band -->
+        <div style="display:flex;align-items:center;gap:32px;padding:20px 40px;background:#14304d;border-top:1px solid rgba(255,255,255,.08)">
+          <span style="font:500 11px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4)">Trusted alongside</span>
+          <div style="display:flex;gap:26px;flex:1;justify-content:space-between;font:600 15px 'Space Grotesk';color:rgba(255,255,255,.72)"><span>WHO</span><span>USAID</span><span>GIZ</span><span>Africa CDC</span><span>SAHPRA</span></div>
+        </div>
+        <!-- feature split -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0">
+          <div class="ph" style="height:340px"><span>Bioreactor / process shot</span></div>
+          <div style="padding:48px 44px;background:#faf9f5">
+            <div style="font:600 11px ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2f6ba8;margin-bottom:18px">Capacity building</div>
+            <div style="font:600 26px/1.2 'Space Grotesk';color:#12335a;margin-bottom:14px;letter-spacing:-.01em">Skills are the real infrastructure.</div>
+            <p style="font:400 14.5px/1.65 Inter;color:#525d68;margin:0 0 24px">Customized technical training in fermentation, purification, scale-up and GMP compliance — from operator level to training-of-trainers, matched to your equipment and regulatory context.</p>
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <div style="display:flex;align-items:center;gap:12px;font:500 14px Inter;color:#2f3a48"><span style="width:20px;height:20px;border-radius:50%;background:#e7eff8;color:#2f6ba8;display:flex;align-items:center;justify-content:center;font:700 11px 'Space Grotesk'">✓</span>Bioprocessing &amp; GMP operations</div>
+              <div style="display:flex;align-items:center;gap:12px;font:500 14px Inter;color:#2f3a48"><span style="width:20px;height:20px;border-radius:50%;background:#e7eff8;color:#2f6ba8;display:flex;align-items:center;justify-content:center;font:700 11px 'Space Grotesk'">✓</span>Regulatory &amp; lot-release systems</div>
+              <div style="display:flex;align-items:center;gap:12px;font:500 14px Inter;color:#2f3a48"><span style="width:20px;height:20px;border-radius:50%;background:#e7eff8;color:#2f6ba8;display:flex;align-items:center;justify-content:center;font:700 11px 'Space Grotesk'">✓</span>Feasibility &amp; process economics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="dv-next">Try next: "expand <a class="dv-oid" href="#1b">1b</a> to the full homepage + other screens" · "give me <a class="dv-oid" href="#1a">1a</a> with 1b's bold hero type" · "swap in our real hex colors: …" · "make <a class="dv-oid" href="#1c">1c</a> lighter / less dark"</p>
+</section>
+
+</x-dc>
+</body>
+</html>
